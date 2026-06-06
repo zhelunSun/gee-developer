@@ -1,0 +1,15 @@
+# GEE Developer Skill — .gitignore
+
+# Work-in-progress (not for public)
+wip/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WorkBuddy internal
+.workbuddy/
+
+# Editor
+.vscode/
+*.swp

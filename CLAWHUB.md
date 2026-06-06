@@ -1,7 +1,7 @@
 # GEE Developer — ClawHub Listing
 
-**Slug:** `gee-developer`
-**Display Name:** GEE Developer
+**Slug:** `earth-engine`
+**Display Name:** Earth Engine Developer
 **Version:** 3.5.0
 **License:** MIT
 **Author:** PandaBro666
@@ -59,7 +59,7 @@ from references.utils import ee_init, task_summary, task_check, asset_exists
 
 ## Links
 
-- **Repository:** https://github.com/PandaBro666/gee-developer
+- **Repository:** https://github.com/PandaBro666/earth-engine
 - **English README:** [README.md](README.md)
 - **中文说明:** [README_zh.md](README_zh.md)
 - **Changelog:** [CHANGELOG.md](CHANGELOG.md)
